@@ -1,0 +1,10 @@
+{
+  "changelog": "Build from commit a7caa01247c18a233ce380a2b59762631b068025",
+  "releaseDate": "2026-03-28T07:48:30.9459433+00:00",
+  "version": "main",
+  "minSupportedVersion": "1.0.0",
+  "size": 69047126,
+  "rollout": 100,
+  "checksum": "sha256:b83db86eb97d4b00536b48c8d42d15f5326df3f6ed242c33631d718b1000ea12",
+  "url": "https://github.com/maxwebgt/sobes-client-realise/releases/download/vmain/app.zip"
+}
